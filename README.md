@@ -7,14 +7,14 @@
 
 **一个点子、一段素材，都能成为一台春晚的开始。**
 
-<a href="https://panghuli-studio.github.io/ai-chunwan/#shows">节目广场</a> · <a href="https://github.com/panghuli-studio/ai-chunwan/issues/new/choose">我要投稿</a> · <a href="docs/ledger.md">公开账本</a> · <a href="#参与开发">参与开发</a>
+<a href="https://chunwan.fun/#shows">节目广场</a> · <a href="https://github.com/panghuli-studio/ai-chunwan/issues/new/choose">我要投稿</a> · <a href="docs/ledger.md">公开账本</a> · <a href="#参与开发">参与开发</a>
 
 </div>
 <!-- studio-header:end -->
 
 ## 参加春晚
 
-[逛节目广场](https://panghuli-studio.github.io/ai-chunwan/) · [投个点子](https://github.com/panghuli-studio/ai-chunwan/issues/new?template=idea.yml) · [分享作品](https://github.com/panghuli-studio/ai-chunwan/issues/new?template=work.yml)
+[逛节目广场](https://chunwan.fun/) · [投个点子](https://github.com/panghuli-studio/ai-chunwan/issues/new?template=idea.yml) · [分享作品](https://github.com/panghuli-studio/ai-chunwan/issues/new?template=work.yml)
 
 打开想看的节目，在 GitHub Issue 正文下点 👍。每个账号对每个节目可投一票，再点取消。评论里的赞不计票。点子和素材都可以投，作品入选和使用方式另行沟通。
 
@@ -24,7 +24,7 @@
 
 ## 参与开发
 
-使用 Node.js 24 或 26，运行 `npm ci` 和 `npm run dev`，打开 <http://localhost:3000/ai-chunwan/>。无需环境变量。提交前运行 `npm run check`。部署和投票口径见[运维说明](docs/deploy.md)。
+使用 Node.js 24 或 26，运行 `npm ci` 和 `npm run dev`，打开 <http://localhost:3000/>。无需环境变量。提交前运行 `npm run check`。部署和投票口径见[运维说明](docs/deploy.md)。
 
 仓库代码使用 [MIT 许可证](LICENSE)。投稿作品的权利归原权利人，发布前单独确认署名与许可。请勿在公开投稿里填写私人联系方式。
 

@@ -1,0 +1,21 @@
+{
+  "app": ".",
+  "css": "app/globals.css",
+  "ui": "components/ui",
+  "design": "DESIGN.md",
+  "docs": "docs/design",
+  "mode": "tailwind",
+  "dark": "media",
+  "dev": "npm run dev",
+  "url": "http://localhost:3000",
+  "pages": [
+    "/"
+  ],
+  "widths": [
+    375,
+    1280
+  ],
+  "seo": {
+    "site": "https://chunwan.fun/"
+  }
+}
