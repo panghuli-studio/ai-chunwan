@@ -33,3 +33,13 @@ test("接口异常不应冒充空列表",async t=>{
   t.mock.method(globalThis,"fetch",async()=>new Response("",{status:403}))
   await assert.rejects(readShows(new AbortController().signal),/403/)
 })
+test("两类投稿都展示免责说明，要求单独勾选版权确认",()=>{
+  for(const name of ["idea","work"]) {
+    const data=parse(readFileSync(".github/ISSUE_TEMPLATE/"+name+".yml","utf8"))
+    const rights=data.body.find(x=>x.id==="rights")
+    assert.equal(rights.type,"checkboxes")
+    assert.equal(rights.attributes.options[0].required,true)
+    assert.match(rights.attributes.options[0].label,/授权/)
+    assert.match(rights.attributes.description,/copyright.md/)
+  }
+})

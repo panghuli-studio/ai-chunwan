@@ -18,3 +18,13 @@ body:
     attributes:
       label: 作品介绍与署名
       description: 可写创作过程、AI 参与的部分、合作需求、使用限制或关联的点子编号。
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: 版权与免责声明
+      description: |
+        投稿公开展示，权利归原权利人，剪辑、播出及宣传另行确认授权。项目方不保证投稿权属，投稿人对侵权依法承担相应责任。
+        [阅读完整说明和撤回方式](https://github.com/panghuli-studio/ai-chunwan/blob/main/docs/copyright.md)
+      options:
+        - label: 我已阅读并同意上述说明，确认有权公开投稿，涉及他人作品、肖像、声音等已取得必要授权。
+          required: true

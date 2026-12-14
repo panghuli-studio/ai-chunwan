@@ -1,0 +1,12 @@
+name: 版权反馈或撤回
+description: 请求核查权利问题、暂停展示或撤回投稿。
+title: "【权利反馈】"
+labels: ["question"]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: 投稿编号、涉及内容与处理请求
+      description: 这里公开可见。可以提供已公开的原作链接，但请勿提交证件、私人联系方式、未打码合同或侵权内容副本。
+    validations:
+      required: true
