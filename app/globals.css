@@ -302,12 +302,16 @@ footer span,footer a { gap:.4rem; min-height:2.8rem }
 }
 @media (prefers-reduced-motion:no-preference) { html { scroll-behavior:smooth } }
 @media (prefers-reduced-motion:reduce) { .pill:hover { transform:none } }
+@media (max-width: 22rem) { header nav { display:none } }
 @media (max-width: 48rem) {
   header .bar { min-height:4rem }
   .brand { font-size:1.06rem; gap:.4rem }
   .brand svg { width:2rem; height:2rem }
-  .git { font-size:.85rem; padding:.5rem .8rem; gap:.3rem }
-  nav { display:none }
+  .git { font-size:.85rem; padding:.5rem .6rem; gap:.3rem }
+  nav { font-size:.86rem; margin-left:auto }
+  nav a:not(:last-child) { display:none }
+  header .bar { gap:.4rem }
+  .git svg:last-child { display:none }
   .hero { grid-template-columns:1fr; text-align:center; padding:2.2rem 0 1.25rem }
   .edition { justify-content:center; font-size:.88rem }
   .hero h1 { font-size:min(13.5vw,5.5rem); margin:.8rem 0 }

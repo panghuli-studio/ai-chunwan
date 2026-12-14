@@ -15,12 +15,13 @@ const questions = [
 export default function Home() {
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"WebSite",name:"全民 AI 春晚 2027",url:site})}}/>
+    <a className="sr-only focus:not-sr-only" href="#content">跳到主要内容</a>
     <header id="top"><div className="wrap bar">
       <a className="brand" href="#top"><TvMinimalPlay aria-hidden="true"/>全民 AI 春晚</a>
       <nav aria-label="站内导航"><a href="#shows">节目广场</a><a href="#guide">参与指南</a><a href="#support">赞助与监督</a></nav>
       <a className="git" href={repo}><SiGithub aria-hidden="true"/>GitHub <ArrowUpRight aria-hidden="true"/></a>
     </div></header>
-    <main>
+    <main id="content">
       <div className="wrap hero">
         <div className="copy">
           <div className="edition"><span/> 2027 丁未羊年 <i/> 节目征集中</div>
