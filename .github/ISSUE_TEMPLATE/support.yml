@@ -1,0 +1,15 @@
+name: 赞助意向与账目监督
+description: 想提供经费、算力或订阅，或对某笔收支有疑问。
+title: "【赞助】"
+labels: ["赞助"]
+body:
+  - type: markdown
+    attributes:
+      value: 这是公开讨论区，登记不产生付款义务。请勿上传转账凭证、联系方式、账户信息、兑换码或身份资料。请勿向评论区提供的账号转账。
+  - type: textarea
+    id: offer
+    attributes:
+      label: 想提供的支持或需要核对的账目
+      placeholder: 例如愿提供几个月的 AI 工具订阅，或注明账本编号和疑问。
+    validations:
+      required: true

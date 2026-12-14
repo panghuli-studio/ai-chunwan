@@ -1,0 +1,11 @@
+{
+  "title":"全民 AI 春晚 2027",
+  "description":"一个点子、一段素材，都能成为一台春晚的开始。",
+  "private":false,
+  "navigation":{
+    "节目广场":"https://panghuli-studio.github.io/ai-chunwan/#shows",
+    "我要投稿":"https://github.com/panghuli-studio/ai-chunwan/issues/new/choose",
+    "公开账本":"docs/ledger.md",
+    "参与开发":"#参与开发"
+  }
+}

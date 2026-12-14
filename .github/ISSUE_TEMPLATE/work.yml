@@ -1,0 +1,20 @@
+name: 分享作品或素材
+description: 一个镜头、一段旋律、一张图或完整节目都欢迎。
+title: "【素材】"
+labels: ["节目", "素材"]
+body:
+  - type: markdown
+    attributes:
+      value: 在标题里写上作品名。投稿会公开，请仅分享有权公开的内容，不要放私人信息、密钥或提取码。投稿不转让版权，采用前另行确认。
+  - type: textarea
+    id: material
+    attributes:
+      label: 作品链接或附件
+      description: 可直接粘贴公开视频或网盘分享链接，也可以把文件拖到这里。文字稿可以直接贴正文。
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 作品介绍与署名
+      description: 可写创作过程、AI 参与的部分、合作需求、使用限制或关联的点子编号。

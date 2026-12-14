@@ -1,0 +1,15 @@
+name: 投个点子
+description: 一句话说说你最想看的节目，暂时没有作品也可以。
+title: "【点子】"
+labels: ["节目", "点子"]
+body:
+  - type: markdown
+    attributes:
+      value: 在标题里写上节目名。这里和节目广场都公开，请勿填写私人联系方式。
+  - type: textarea
+    id: idea
+    attributes:
+      label: 想看什么
+      placeholder: 比如让十二生肖用家乡话说一段群口相声。
+    validations:
+      required: true
