@@ -334,3 +334,55 @@ footer span,footer a { gap:.4rem; min-height:2.8rem }
   .vote svg:last-child { display:none }
   footer { font-size:.8rem }
 }
+
+@utility stage {
+  position:relative; isolation:isolate; overflow:hidden;
+  background:var(--red-600) url("/stage.webp") center / 100% 100% no-repeat;
+  color:var(--neutral-50);
+  border-bottom:3px solid var(--amber-400);
+}
+@utility rights { font-size:.94rem; line-height:1.7; color:var(--foreground) }
+.rights a { display:block; width:fit-content; color:var(--primary); font-weight:bold; text-decoration:underline; text-underline-offset:.2em; margin-bottom:.25rem }
+.submit { max-height:88dvh; overflow:auto }
+header { background:color-mix(in srgb,var(--red-600) 68%,var(--neutral-950)); color:var(--neutral-50); border-color:var(--amber-400) }
+header .git { border-color:var(--amber-300) }
+header .brand svg { color:var(--red-600); background:var(--amber-300) }
+.stage .hero { padding-block:clamp(4rem,5vw,7rem) clamp(5rem,7vw,9rem); width:min(78%,73rem); grid-template-columns:52% 48% }
+.stage .copy { padding-left:min(4vw,4rem) }
+.stage .edition, .stage h1 { color:var(--amber-300) }
+.stage h1 { margin-block:.85rem 1.1rem; font-size:min(7.15vw,6rem); background-image:linear-gradient(var(--neutral-50),var(--amber-400)); background-clip:text; -webkit-text-fill-color:transparent }
+.stage .intro { color:var(--neutral-50) }
+.stage .red { color:color-mix(in srgb,var(--red-600) 65%,var(--neutral-950)); background:var(--amber-300); border-color:var(--amber-300) }
+.stage .outline-link { border-color:var(--neutral-50) }
+.stage .mascot { width:106%; margin-left:-3% }
+.stage :focus-visible,header :focus-visible { outline-color:var(--white) }
+header nav a:hover { color:var(--amber-300) }
+header .git:hover { color:var(--neutral-950); background:var(--amber-300) }
+@utility sparks { position:absolute; inset:0; z-index:-1; pointer-events:none }
+.sparks i { position:absolute; top:5%; width:.42rem; height:.8rem; background:var(--amber-400); opacity:.82; transform:rotate(32deg) }
+.sparks i:nth-child(1){left:19%}.sparks i:nth-child(2){left:36%}.sparks i:nth-child(3){left:61%}.sparks i:nth-child(4){left:77%}
+.sparks i:nth-child(5){left:6%;top:40%}.sparks i:nth-child(6){left:48%;top:18%}.sparks i:nth-child(7){left:52%;top:42%}.sparks i:nth-child(8){left:22%;top:87%}
+.sparks i:nth-child(9){left:43%;top:70%}.sparks i:nth-child(10){left:85%;top:70%}.sparks i:nth-child(11){left:91%;top:45%}.sparks i:nth-child(12){left:9%;top:54%}
+@media(prefers-reduced-motion:no-preference){
+  .sparks i { animation:celebrate 3.6s ease-out both }
+  .sparks i:nth-child(2n){animation-delay:.45s}
+  .sparks i:nth-child(3n){animation-delay:.9s}
+  @keyframes celebrate { from{translate:-1rem -8rem;rotate:-240deg;opacity:0} 25%{opacity:.9} to{translate:0;rotate:0deg} }
+}
+@media(max-width:62rem) and (min-width:48.01rem){
+  .stage .hero{width:78%}
+  .stage .copy{padding-left:4vw}
+  .stage .actions{gap:.55rem}
+  .stage .pill{padding-inline:.9rem;font-size:1rem}
+  .stage .intro{font-size:.9rem}
+}
+@media(max-width:48rem){
+  .stage{background-image:url("/stage-mobile.webp")}
+  .stage .hero{grid-template-columns:1fr;width:90%;padding:3rem 0 2.6rem}
+  .stage .copy{padding:0}
+  .stage .edition{font-size:min(3.5vw,1rem);gap:.45rem}
+  .stage h1{font-size:min(13.8vw,5.4rem);margin:.9rem 0 .6rem}
+  .stage .mascot{width:min(98%,24rem);margin:1.1rem auto 0}
+  .sparks i:nth-child(n+5){display:none}
+}
+@media(forced-colors:active){.stage h1{-webkit-text-fill-color:currentColor}}

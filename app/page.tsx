@@ -22,7 +22,9 @@ export default function Home() {
       <a className="git" href={repo}><SiGithub aria-hidden="true"/>GitHub <ArrowUpRight aria-hidden="true"/></a>
     </div></header>
     <main id="content">
-      <div className="wrap hero">
+      <div className="stage">
+        <div className="sparks" aria-hidden="true">{Array.from({length:12},(_,i)=><i key={i}/>)}</div>
+        <div className="wrap hero">
         <div className="copy">
           <div className="edition"><span/> 2027 丁未羊年 <i/> 节目征集中</div>
           <h1 className="type-display-lg">全民 <b>AI</b> 春晚</h1>
@@ -34,6 +36,7 @@ export default function Home() {
               <DialogContent>
                 <DialogTitle>你想分享什么？</DialogTitle>
                 <DialogDescription>将打开 GitHub 公开投稿表单，需要登录。请勿留下私人联系方式。</DialogDescription>
+                <p className="rights"><a href={repo+"/blob/main/docs/copyright.md"} target="_blank" rel="noopener noreferrer">版权与免责声明</a>请只投有权公开的内容。投稿人依法承担相应侵权责任。版权归原权利人，剪辑、播出和宣传另行确认授权。</p>
                 <a className="choice" href={form("idea")}><Lightbulb aria-hidden="true"/>投个点子<ArrowUpRight aria-hidden="true"/></a>
                 <a className="choice" href={form("work")}><Clapperboard aria-hidden="true"/>分享作品或素材<ArrowUpRight aria-hidden="true"/></a>
               </DialogContent>
@@ -42,6 +45,7 @@ export default function Home() {
           </div>
         </div>
         <Image className="mascot" src="/goat.webp" alt="穿红唐装的小羊举起话筒，在灯笼和烟花间放声唱歌" width={1200} height={800} preload/>
+      </div>
       </div>
       <div className="paper"><div className="wrap">
         <section id="shows"><Board/></section>

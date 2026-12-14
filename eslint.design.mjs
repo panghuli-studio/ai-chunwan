@@ -30,6 +30,10 @@ const designRules = [
     plugins: { shadcn, tailwindcss },
     settings: { tailwindcss: { cssConfigPath: CSS } },
     rules: {
+      "no-restricted-syntax": ["error", {
+        selector: "JSXOpeningElement[name.name=/^(button|input|select|table|label|svg)$/]",
+        message: "优先使用组件库并保留键盘与无障碍行为",
+      }],
       // 写死的颜色，如 bg-pink-500、#333
       "shadcn/no-raw-colors": "error",
       // 任意值，如 p-[13px]、w-[347px]
@@ -48,6 +52,7 @@ const designRules = [
     // 组件库源码本身就是在定义外观，「不许改样式」那几条对它不成立
     files: [`${UI}/**`],
     rules: {
+      "no-restricted-syntax": "off",
       "shadcn/no-restyle": "off",
       "shadcn/no-arbitrary-values": "off",
       "shadcn/no-inline-styles": "off",

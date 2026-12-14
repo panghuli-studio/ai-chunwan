@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "serve out",
-    "lint": "eslint",
+    "lint": "node scripts/design/lint-baseline.mjs && eslint",
     "typecheck": "tsc --noEmit",
     "design:check": "node scripts/design/design-lint.mjs && node scripts/design/design-tokens.mjs --check && node scripts/design/check-ui-base.mjs && node scripts/design/check-design-docs.mjs",
     "seo:check": "node scripts/design/seo-check.mjs",
