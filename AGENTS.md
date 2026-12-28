@@ -45,3 +45,12 @@ npx eslint .                              # 含 @shadcn/lint
 node scripts/design/seo-check.mjs            # 有公开页面时：对跑着的生产构建查 sitemap、canonical、标题描述、noindex
 ```
 <!-- frontend:end -->
+
+
+<!-- studio:governance:start -->
+## Studio collaboration
+
+- Read the repository and directory instructions before editing. Keep each PR focused and preserve unrelated changes.
+- Validate affected components and report the checks and any gaps. Keep credentials, user records and private infrastructure details out of commits, logs and PRs.
+- For shared changes, identify affected clients and release channels. A merge reminder requests a decision. Follow the project's release authorization and verify the published version separately.
+<!-- studio:governance:end -->
